@@ -8,7 +8,7 @@ quantum-decision-crawler1.py - Video on YouTube
 
 quantum-decision-crawler4.py running on DGX Spark GB10 - Video on YouTube
 
-[![Watch the video](https://youtube.com/vi/3Bhc13fEJW4/hqdefault.jpg)](https://youtube.com/embed/3Bhc13fEJW4)
+[![Watch the video](https://img.youtube.com/vi/3Bhc13fEJW4/hqdefault.jpg)](https://www.youtube.com/embed/3Bhc13fEJW4)
 
 This project uses Qiskit. Qiskit is a registered trademark of IBM. 
 This repository is independent and not affiliated with or endorsed by IBM.
