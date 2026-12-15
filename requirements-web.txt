@@ -3,4 +3,5 @@ requests
 bs4
 numpy
 qiskit
+qiskit-aer
 cupy
