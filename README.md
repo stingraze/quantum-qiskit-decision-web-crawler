@@ -387,6 +387,8 @@ Even with GPU Aer, note that small circuits like 5 qubits may not benefit much.
 - `quantum-decision-crawler3.py` — v3 crawler with benchmark/comparison support
 - `quantum-decision-crawler4.py` — v4 stable crawler with hybrid scoring and dead-end backtracking
 - `quantum-decision-crawler5.py` — v5 experimental crawler with adaptive quantum annealing and content relevance scoring (needs further testing)
+- `quantum-decision-crawler5.py` - v6 experimental crawler (needs further testing)
+- `search-quantum-decision-crawler.py` - Based on v6 experimental crawler, supports Exa for receiving seed URLs.
 - `app.py` — Flask web application providing a browser dashboard and REST API for managing crawl jobs
 - `requirements-web.txt` — Python dependencies for the Flask web app
 - `seeds.txt` — seed URLs (one per line)
