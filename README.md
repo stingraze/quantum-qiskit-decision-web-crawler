@@ -4,6 +4,8 @@
 
 ## New: Exa (Search Engine API) supported in new script!
 
+search-quantum-decision-crawler.py
+
 Usage Sample:
 
 ```bash
@@ -21,6 +23,9 @@ python search-quantum-decision-crawler.py \
 ```
 
 ## New - 2: Better UI version released!
+
+search-quantum-decision-crawler2.py
+
 Usage Sample:
 
 ```bash
