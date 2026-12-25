@@ -2,7 +2,7 @@
 
 (Still in Alpha Stage)
 
-# New: Exa (Search Engine API) supported in new script!
+## New: Exa (Search Engine API) supported in new script!
 
 Example:
 
