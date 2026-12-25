@@ -4,7 +4,7 @@
 
 ## New: Exa (Search Engine API) supported in new script!
 
-Example:
+Usage Sample:
 
 ```bash
 export EXA_API_KEY=...
@@ -19,6 +19,25 @@ python search-quantum-decision-crawler.py \
   --out crawl.jsonl \
   --debug
 ```
+
+## New - 2: Better UI version released!
+Usage Sample:
+
+```bash
+export EXA_API_KEY=...
+uv run search-quantum-decision-crawler2.py \
+  --exa-query "Indian Shinkansen" \
+  --exa-num-results 10 \
+  --crawl-type anneal \
+  --relevance-keywords "India, bullet train, Shinkansen, Japan, cooperation" \
+  --max-pages 150 \
+  --max-depth 3 \
+  --seeds-out seeds-exa.txt \
+  --out crawl.jsonl \
+  --debug
+
+```
+
 
 quantum-decision-crawler1.py - Video on YouTube
 
@@ -389,6 +408,7 @@ Even with GPU Aer, note that small circuits like 5 qubits may not benefit much.
 - `quantum-decision-crawler5.py` — v5 experimental crawler with adaptive quantum annealing and content relevance scoring (needs further testing)
 - `quantum-decision-crawler5.py` - v6 experimental crawler (needs further testing)
 - `search-quantum-decision-crawler.py` - Based on v6 experimental crawler, supports Exa for receiving seed URLs.
+- `search-quantum-decision-crawler2.py` - Based on search-quantum-decision-crawler, Better UI (by using rich).
 - `app.py` — Flask web application providing a browser dashboard and REST API for managing crawl jobs
 - `requirements-web.txt` — Python dependencies for the Flask web app
 - `seeds.txt` — seed URLs (one per line)
