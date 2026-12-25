@@ -2,6 +2,24 @@
 
 (Still in Alpha Stage)
 
+# New: Exa (Search Engine API) supported in new script!
+
+Example:
+
+```bash
+export EXA_API_KEY=...
+python search-quantum-decision-crawler.py \
+  --exa-query "quantum web crawler Qiskit" \
+  --exa-num-results 8 \
+  --crawl-type quantum-walk \
+  --relevance-keywords "quantum,crawler,qiskit" \
+  --max-pages 40 \
+  --max-depth 2 \
+  --seeds-out seeds-exa.txt \
+  --out crawl.jsonl \
+  --debug
+```
+
 quantum-decision-crawler1.py - Video on YouTube
 
 [![Watch the video](https://img.youtube.com/vi/UE0z3WZRcwc/hqdefault.jpg)](https://www.youtube.com/embed/UE0z3WZRcwc)
